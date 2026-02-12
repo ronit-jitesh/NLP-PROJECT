@@ -1,0 +1,24 @@
+{
+  "threshold": 0.85,
+  "gpt_fallback_accuracy": 0.84,
+  "train": {
+    "bert_only_accuracy": 0.9257142857142857,
+    "hybrid_accuracy": 0.9371428571428572,
+    "n_samples": 175,
+    "n_high_conf": 145,
+    "n_low_conf": 30
+  },
+  "test": {
+    "bert_only_accuracy": 0.8933333333333333,
+    "hybrid_accuracy": 0.9066666666666666,
+    "n_samples": 75,
+    "n_high_conf": 68,
+    "n_low_conf": 7
+  },
+  "gap": {
+    "bert_only": 0.0323809523809524,
+    "hybrid": 0.030476190476190546
+  },
+  "overfitting": false,
+  "recommendation": "hybrid"
+}

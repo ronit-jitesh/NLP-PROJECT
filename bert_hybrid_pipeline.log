@@ -1,0 +1,61 @@
+2026-02-04 19:44:05,319 - BERT_Hybrid - INFO - Loaded 75 samples from data/processed/test.csv
+2026-02-04 19:44:05,319 - BERT_Hybrid - INFO - Loading BERT classifier...
+2026-02-04 19:44:07,703 - src.llm.bert_classifier - INFO - Loading BERT model: roberta-large-mnli on mps
+2026-02-04 19:44:07,887 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:44:08,010 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-04 19:44:08,132 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:44:08,247 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-04 19:44:08,366 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:44:08,483 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-04 19:44:08,735 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:44:10,380 - src.llm.bert_classifier - INFO - Model loaded successfully with 355.4M parameters
+2026-02-04 19:44:10,381 - BERT_Hybrid - INFO - Starting hybrid pipeline with 75 samples
+2026-02-04 19:44:10,381 - BERT_Hybrid - INFO - Confidence threshold: 0.85
+2026-02-04 19:44:10,381 - BERT_Hybrid - INFO - Step 1: Running BERT inference...
+2026-02-04 19:44:14,765 - BERT_Hybrid - INFO - Step 2: Analyzing confidence distribution...
+2026-02-04 19:44:14,768 - BERT_Hybrid - INFO -   Mean confidence: 0.9628
+2026-02-04 19:44:14,768 - BERT_Hybrid - INFO -   Optimal threshold suggestion: 0.70
+2026-02-04 19:44:14,768 - BERT_Hybrid - INFO - Step 3: Identified 7 low-confidence samples (9.3%)
+2026-02-04 19:44:14,769 - BERT_Hybrid - INFO - Initializing GPT-4o client...
+2026-02-04 19:44:15,209 - BERT_Hybrid - ERROR - Failed to initialize OpenAI client: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+2026-02-04 19:45:25,695 - BERT_Hybrid - INFO - Loaded 75 samples from data/processed/test.csv
+2026-02-04 19:45:25,696 - BERT_Hybrid - INFO - Loading BERT classifier...
+2026-02-04 19:45:27,186 - src.llm.bert_classifier - INFO - Loading BERT model: roberta-large-mnli on mps
+2026-02-04 19:45:27,373 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:45:27,497 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-04 19:45:27,611 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:45:27,728 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-04 19:45:27,869 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:45:27,996 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-04 19:45:28,213 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:45:28,213 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-04 19:45:29,578 - src.llm.bert_classifier - INFO - Model loaded successfully with 355.4M parameters
+2026-02-04 19:45:29,579 - BERT_Hybrid - INFO - Starting hybrid pipeline with 75 samples
+2026-02-04 19:45:29,579 - BERT_Hybrid - INFO - Confidence threshold: 0.85
+2026-02-04 19:45:29,579 - BERT_Hybrid - INFO - Step 1: Running BERT inference...
+2026-02-04 19:45:32,042 - BERT_Hybrid - INFO - Step 2: Analyzing confidence distribution...
+2026-02-04 19:45:32,045 - BERT_Hybrid - INFO -   Mean confidence: 0.9628
+2026-02-04 19:45:32,045 - BERT_Hybrid - INFO -   Optimal threshold suggestion: 0.70
+2026-02-04 19:45:32,045 - BERT_Hybrid - INFO - Step 3: Identified 7 low-confidence samples (9.3%)
+2026-02-04 19:45:32,047 - BERT_Hybrid - INFO - Initializing GPT-4o client...
+2026-02-04 19:45:32,385 - BERT_Hybrid - ERROR - Failed to initialize OpenAI client: OPENAI_API_KEY environment variable not set
+2026-02-04 19:46:43,200 - BERT_Hybrid - INFO - Loaded 75 samples from data/processed/test.csv
+2026-02-04 19:46:43,200 - BERT_Hybrid - INFO - Loading BERT classifier...
+2026-02-04 19:46:44,709 - src.llm.bert_classifier - INFO - Loading BERT model: roberta-large-mnli on mps
+2026-02-04 19:46:44,895 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:46:45,009 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-04 19:46:45,120 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:46:45,227 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-04 19:46:45,337 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-02-04 19:46:45,449 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-04 19:46:45,678 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/roberta-large-mnli/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-02-04 19:46:46,961 - src.llm.bert_classifier - INFO - Model loaded successfully with 355.4M parameters
+2026-02-04 19:46:46,962 - BERT_Hybrid - INFO - Starting hybrid pipeline with 75 samples
+2026-02-04 19:46:46,962 - BERT_Hybrid - INFO - Confidence threshold: 0.85
+2026-02-04 19:46:46,962 - BERT_Hybrid - INFO - Step 1: Running BERT inference...
+2026-02-04 19:46:49,486 - BERT_Hybrid - INFO - Step 2: Analyzing confidence distribution...
+2026-02-04 19:46:49,492 - BERT_Hybrid - INFO -   Mean confidence: 0.9628
+2026-02-04 19:46:49,492 - BERT_Hybrid - INFO -   Optimal threshold suggestion: 0.70
+2026-02-04 19:46:49,492 - BERT_Hybrid - INFO - Step 3: Identified 7 low-confidence samples (9.3%)
+2026-02-04 19:46:49,494 - BERT_Hybrid - INFO - Step 4: BERT-only mode - skipping GPT-4o routing for 7 low-confidence samples
+2026-02-04 19:46:49,494 - BERT_Hybrid - INFO - Step 5: Calculating final metrics...

@@ -1,0 +1,22 @@
+{
+  "bert_only": {
+    "accuracy": 0.8933333333333333,
+    "macro_f1": 0.8938402027477658,
+    "per_class_f1": {
+      "entailment": 0.8627450980392157,
+      "neutral": 0.88,
+      "contradiction": 0.9387755102040817
+    }
+  },
+  "confidence": {
+    "mean": 0.962786705493927,
+    "std": 0.06639065585843426,
+    "min": 0.6576789617538452,
+    "max": 0.9995177984237671
+  },
+  "routing_at_0.85": {
+    "high_confidence": 68,
+    "low_confidence": 7,
+    "pct_needing_gpt": 9.333333333333334
+  }
+}
